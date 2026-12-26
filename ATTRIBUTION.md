@@ -11,16 +11,21 @@ Links go to the court's site wherever it holds the judgment, and to CommonLII on
 
 Nothing in this dataset is endorsed by, or published on behalf of, any court.
 
-## What the ODbL covers
+## What `Elefant-OLDL-1.0` covers
 
-The Open Database License covers our database: its selection, arrangement and the values we recorded. Section 2.4 of the licence says it "does not cover any rights" in the individual contents beyond database rights and contract.
+The **Elefant Open Legal Data Licence v1.0 (`Elefant-OLDL-1.0`)** covers our database: its selection, arrangement, schema, structured extractions, and verification metadata. It does not restrict your independent use of the underlying court judgments.
+
+- **Permitted free uses (with attribution):** Lawyers, law firms, in-house legal teams, courts, regulators, researchers, academics, and end-user AI harnesses (including Elefant, Claude, Claude Code, Codex, Gemini, and internal firm agents) operating for those permitted uses.
+- **Commercial licence required:** Competing legal AI platforms, legal tech SaaS vendors, legal research databases, or data-as-a-service providers offering commercial products/services or substitute datasets to external third-party customers (contact `founders@elefant.legal`).
+
+See `LICENSE` for the full binding text.
 
 ## Using the data
 
-If you publish work produced from this data, attribute it as:
+If you publish or share work produced from this data, attribute it as:
 > Elefant | https://elefant.legal/
 
-Under ODbL s 4.3, you may use:
-> Contains information from Singapore sentencing data (Elefant | https://elefant.legal/), which is made available here under the Open Database License (ODbL).
+Suggested citation line:
+> Contains information from *Singapore sentencing data* (Elefant | https://elefant.legal/), release `datasets-v1.1-2026-12-26`, made available under the Elefant Open Legal Data Licence v1.0 (`Elefant-OLDL-1.0`).
 
-Link "Elefant" to https://elefant.legal/, "Singapore sentencing data" to https://github.com/elegantelefant/open-datasets, and "Open Database License" to https://opendatacommons.org/licenses/odbl/1-0/.
+Link "Elefant" to https://elefant.legal/, "Singapore sentencing data" to https://github.com/elegantelefant/open-datasets, and the licence to https://github.com/elegantelefant/open-datasets/blob/main/LICENSE.

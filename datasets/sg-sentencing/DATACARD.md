@@ -1,6 +1,6 @@
 # Data card: Singapore sentencing data
 
-This card describes release `datasets-v1-2026-12-07`.
+This card describes release `datasets-v1.1-2026-12-26`.
 
 ## Source
 

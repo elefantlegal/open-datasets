@@ -2,7 +2,7 @@
 
 Structured data read from published Singapore criminal judgments: for each accused in each judgment, the charges and provisions, the outcome of each charge (acquittals included), the sentence passed, the factors the court weighed and, on appeal, what the appeal court did. Every value read from a judgment comes with the passage it was read from, so you can check it in seconds and cite the judgment, not us.
 
-Release: `datasets-v1-2026-12-07` · Rows: 229 from 217 judgments · Licence: ODbL 1.0
+Release: `datasets-v1.1-2026-12-26` · Rows: 229 from 217 judgments · Licence: Elefant Open Legal Data Licence v1.0 (`Elefant-OLDL-1.0`)
 
 ## What is in a row
 
@@ -46,13 +46,13 @@ We check by sampling. Each day a random batch of values is read against the judg
 
 > Attribution: Elefant | https://elefant.legal/
 >
-> Elefant | https://elefant.legal/, *Singapore sentencing data*, release `datasets-v1-2026-12-07`, https://github.com/elegantelefant/open-datasets (ODbL 1.0).
+> Elefant | https://elefant.legal/, *Singapore sentencing data*, release `datasets-v1.1-2026-12-26`, https://github.com/elegantelefant/open-datasets (`Elefant-OLDL-1.0`).
 
 When you rely on a value, cite the judgment itself; the row gives its citation.
 
 ## Licence
 
-The database is made available under the Open Database License (ODbL) 1.0; the full text is in `LICENSE`. In the licence's own summary, you may copy, use and adapt it as long as you attribute it, share any adapted version you publish under the same licence, and keep it open (https://opendatacommons.org/licenses/odbl/summary/; the summary is not the licence). The judgments, and the passages quoted from them in each row, are the courts' words, not ours. We do not republish judgments; each row links to the judgment. Our licence covers our database only. See `ATTRIBUTION.md`.
+The database is made available under the **Elefant Open Legal Data Licence v1.0 (`Elefant-OLDL-1.0`)**; the full text is in `LICENSE`. **Free for lawyers, law firms, in-house legal teams, courts, regulators, researchers, and academics** (including use inside AI harnesses such as Elefant, Claude, Claude Code, Codex, and Gemini for your own legal work) with attribution (`Elefant | https://elefant.legal/`). **Commercial licence required** for competing legal AI platforms, legal tech SaaS vendors, or data-as-a-service providers bundling, redistributing, or training models on this database for external customers (contact `founders@elefant.legal`). The judgments, and the passages quoted from them in each row, are the courts' words, not ours. We do not republish judgments; each row links to the judgment. Our licence covers our database only. See `ATTRIBUTION.md`.
 
 ## Report an error
 

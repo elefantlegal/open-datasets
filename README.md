@@ -46,7 +46,7 @@ We check by sampling. Each day a random batch of values is read against the judg
 
 > Attribution: Elefant | https://elefant.legal/
 >
-> Elefant | https://elefant.legal/, *Singapore sentencing data*, release `datasets-v1.1-2026-12-26`, https://github.com/elegantelefant/open-datasets (`Elefant-OLDL-1.0`).
+> Elefant | https://elefant.legal/, *Singapore sentencing data*, release `datasets-v1.1-2026-12-26`, https://github.com/elefantlegal/open-datasets (`Elefant-OLDL-1.0`).
 
 When you rely on a value, cite the judgment itself; the row gives its citation.
 

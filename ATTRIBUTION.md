@@ -28,4 +28,4 @@ If you publish or share work produced from this data, attribute it as:
 Suggested citation line:
 > Contains information from *Singapore sentencing data* (Elefant | https://elefant.legal/), release `datasets-v1.1-2026-12-26`, made available under the Elefant Open Legal Data Licence v1.0 (`Elefant-OLDL-1.0`).
 
-Link "Elefant" to https://elefant.legal/, "Singapore sentencing data" to https://github.com/elegantelefant/open-datasets, and the licence to https://github.com/elegantelefant/open-datasets/blob/main/LICENSE.
+Link "Elefant" to https://elefant.legal/, "Singapore sentencing data" to https://github.com/elefantlegal/open-datasets, and the licence to https://github.com/elefantlegal/open-datasets/blob/main/LICENSE.
